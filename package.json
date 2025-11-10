@@ -1,0 +1,17 @@
+{
+  "name": "anelishaa-uber-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Uber Partners",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "uber",
+    "landing",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT"
+}
